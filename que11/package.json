@@ -1,0 +1,12 @@
+{
+  "name": "smart-emi-calculator",
+  "version": "1.0.0",
+  "description": "Simple EMI Calculator for Node.js",
+  "license": "ISC",
+  "author": "Utsav",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
